@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hallucination Detection & Grounding System
 
 A full-stack system that detects hallucinations in LLM-generated text by grounding each claim against a source document using semantic retrieval, natural language inference (NLI), and optional Gemini-powered correction.
@@ -279,3 +280,6 @@ For full [HaluEval](https://github.com/RUCAIBox/HaluEval) evaluation, extend `ev
 ## License
 
 MIT — use and modify freely.
+=======
+# hallucination-detector
+>>>>>>> 62d6e5ebf9ecae9e84d5811ca1d956ccb7f21080
