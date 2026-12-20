@@ -1,0 +1,7 @@
+requests
+datasets
+scikit-learn
+pandas
+matplotlib
+sentence-transformers
+spacy

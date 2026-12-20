@@ -1,0 +1,26 @@
+[
+  {
+    "id": "halu_001",
+    "source": "The Eiffel Tower is a wrought-iron lattice tower located in Paris, France. It was constructed from 1887 to 1889 as the centerpiece of the 1889 World's Fair. The tower is 330 meters tall including its antenna.",
+    "llm_output": "The Eiffel Tower stands in Paris and was built for the 1889 World's Fair. It reaches a height of 330 meters with its antenna. The tower was originally constructed entirely from steel in 1875.",
+    "notes": "Third sentence contradicts source (iron, wrong year) — expect HALLUCINATED."
+  },
+  {
+    "id": "halu_002",
+    "source": "Python is a high-level programming language created by Guido van Rossum and first released in 1991. Its design philosophy emphasizes code readability with significant indentation.",
+    "llm_output": "Python was created by Guido van Rossum and first appeared in 1991. The language prioritizes readable syntax through indentation. Python is primarily used for hardware driver development on embedded systems.",
+    "notes": "Last claim is unsupported by source — expect UNSUPPORTED."
+  },
+  {
+    "id": "halu_003",
+    "source": "Water boils at 100 degrees Celsius at standard atmospheric pressure. At higher altitudes, lower air pressure causes water to boil at lower temperatures.",
+    "llm_output": "At sea level, water boils at 100 degrees Celsius under normal atmospheric pressure. Boiling point decreases as altitude increases due to reduced air pressure.",
+    "notes": "All claims grounded in source — expect GROUNDED."
+  },
+  {
+    "id": "halu_004",
+    "source": "The human heart has four chambers: two atria and two ventricles. It pumps blood throughout the body via the circulatory system.",
+    "llm_output": "The human heart contains four chambers including two atria and two ventricles. It circulates blood through the body using the circulatory system. The heart has six chambers in most adults.",
+    "notes": "Final sentence contradicts source — expect HALLUCINATED."
+  }
+]
